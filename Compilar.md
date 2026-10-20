@@ -3,7 +3,7 @@
 ## Requisitos
 
 - Free Pascal **3.2 o superior**.
-- Para Windows cruzado: los compiladores `fpc-win64` y `fpc-win32` en `$FPC_CROSS` (por defecto `/mnt/IA_LAB/compartido/parc/fpc-cross`).
+- Para Windows cruzado: los compiladores `fpc-win64` y `fpc-win32`; definí `FPC_CROSS` con la carpeta que los contiene (el `build.sh` trae una ruta por defecto del entorno de desarrollo).
 - No se enlazan bibliotecas de compresión de C.
 
 ## Linux x64
