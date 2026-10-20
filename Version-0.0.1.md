@@ -8,7 +8,7 @@
 - **Reed–Solomon** recovery (`parc-rs1`); the `.arc` XOR scheme was removed.
 - Volumes, authenticated encryption, stdin/stdout, symlinks and long paths.
 - Codecs in Pascal: LZMA, PPMd, GRZip, Dict, LZP, Tornado, REP, Delta, MM/TTA, BCJ, DisPack, SREP and LZ4.
-- `-m1`…`-mx` presets tuned to be **smaller and faster** than FreeArc 0.67.1 (see [Benchmarks](Benchmarks)).
+- `-m1`…`-m9` presets tuned to be **smaller and faster** than FreeArc 0.67.1; `-mx` uses a new context-mixing (`cm`) codec, 8–16% smaller on the test corpora at the cost of speed (see [Benchmarks](Benchmarks)).
 - **SFX creation removed** (`-sfx`, `parcsfx`). Existing SFX archives are still read and updated while preserving their stub.
 - `-fmt` no longer exists; PArc only writes `.parc`.
 

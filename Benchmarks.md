@@ -15,7 +15,8 @@ Delta of total archive size (PArc − FreeArc; negative = PArc smaller):
 | `-m3` | −2.2% to −7.7% | −1.2% | −1.2% | −4.6% |
 | `-m4` | −3.4% to −8.0% | −2.8% | −2.3% | −4.2% |
 | `-m5` | −0.6% to −1.3% | −0.9% | −0.6% | −0.5% |
-| `-m6`…`-mx` | −0.3% to −0.7% | −0.2% | −0.3% | −0.3% |
+| `-m6`…`-m9` | −0.3% to −0.7% | −0.2% | −0.3% | −0.3% |
+| `-mx` (CM) | −9.2% to −16.1% | −8.2% | −8.2% | −7.5% |
 
 ## Speed
 
@@ -29,7 +30,7 @@ Wall-clock time on the 44 MB mixed corpus (FreeArc includes Wine startup):
 | `-m4` | 4.93 s | 6.41 s | | `-m9` | 8.99 s | 10.81 s |
 | `-m5` | 7.07 s | 8.74 s | | `-mx` | 8.95 s | 11.02 s |
 
-Across all seven corpora PArc is also ahead or tied within noise at every level. Size margins at `-m5`/`-m6` on the heterogeneous corpus are small (0.04–0.14%).
+Across all seven corpora PArc is also ahead or tied within noise at every level up to `-m9`. `-mx` trades speed for ratio: on the 20 MB text corpus it takes ~21 s vs ~4.4 s for FreeArc `-mx`, but produces 1.81 MB vs 2.16 MB. Size margins at `-m5`/`-m6` on the heterogeneous corpus are small (0.04–0.14%).
 
 ## Reproduce
 
