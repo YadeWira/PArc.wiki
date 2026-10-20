@@ -1,1 +1,1 @@
-PArc 0.0.1 · [Repositorio](https://github.com/YadeWira/PArc) · [Issues](https://github.com/YadeWira/PArc/issues) · Documentación en español; README en inglés.
+PArc 0.0.1 · [Repository](https://github.com/YadeWira/PArc) · [Issues](https://github.com/YadeWira/PArc/issues) · Wiki in English; the manual and format docs are in Spanish.

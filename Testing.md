@@ -1,0 +1,22 @@
+# Testing
+
+The suite runs against `.parc` archives and uses the C sources in `reference/freearc-0.67/Compression/` as codec oracles. FreeArc is not needed to use PArc.
+
+```sh
+./build.sh linux64
+bash tests/cli.sh
+bash tests/stdio.sh tests/volumes.sh
+bash tests/rs_recovery.sh tests/parc_crypt.sh
+bash tests/dispack.sh tests/srep.sh tests/bcj.sh
+bash tests/run_tornado_tests.sh tests/crypto_vectors.sh
+bash tests/run_lzma_tests.py build/tests/test_lzma
+sudo bash tests/fixes.sh          # masks, links, full disk, FAT32
+python3 tests/fuzz.py build/linux64/parc 100 build/linux64/parc
+```
+
+- `tests/cli.sh`: smoke test for all 10 commands, options and exit codes.
+- `fixes.sh` needs `sudo` for full-disk, FAT32 and symlink tests.
+- Codec tests compare against FreeArc C decoders; LZMA tests also compare against liblzma.
+- Fuzzing: 100 corrupted variants must never crash or hang.
+
+Version 0.0.1 status and platform matrix: [Version 0.0.1](Version-0.0.1).

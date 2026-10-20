@@ -1,41 +1,41 @@
 # PArc
 
-**PArc 0.0.1** es un archivador de línea de comandos escrito en Free Pascal para **Windows 7+ (x86/x64)** y **Linux x64**. Usa su propio formato, **`.parc`**, heredero del contenedor de FreeArc: fechas en nanosegundos, atributos de Windows, permisos y enlaces de Unix, bloques sólidos, recuperación Reed–Solomon, volúmenes y cifrado autenticado.
+**PArc 0.0.1** is a command-line archiver written in Free Pascal for **Windows 7+ (x86/x64)** and **Linux x64**. It uses its own archive format, **`.parc`**, a modernized descendant of the FreeArc container: nanosecond timestamps, Windows attributes, Unix permissions and symlinks, solid blocks, Reed–Solomon recovery, volumes and authenticated encryption.
 
-> **Alcance:** PArc lee y escribe **solamente `.parc`**. No lee ni escribe `.arc`; ese formato y los demás contenedores (`.zip`, `.7z`, `.rar`) están en [FreeArc-ex](https://github.com/YadeWira/FreeArc-ex).
+> **Scope:** PArc reads and writes **only `.parc`**. It does not read or write `.arc`; that format and the other containers (`.zip`, `.7z`, `.rar`) live in [FreeArc-ex](https://github.com/YadeWira/FreeArc-ex).
 >
-> La **creación de SFX** (`-sfx`) fue descartada en 0.0.1. Los SFX existentes se listan, verifican y extraen; al actualizarlos se conserva su módulo.
+> **SFX creation** (`-sfx`) was dropped in 0.0.1. Existing self-extractors can still be listed, tested and extracted; updating one preserves its stub.
 
-## Empezar en 30 segundos
+## Quick start
 
 ```sh
-parc a copia.parc carpeta -m4        # crear (m4 = nivel por defecto)
-parc l copia.parc                    # listar
-parc t copia.parc                    # verificar CRCs
-parc x copia.parc -dprestaurado      # extraer conservando rutas
-parc e copia.parc -dprestaurado      # extraer sin rutas
+parc a backup.parc folder -m4        # create (m4 = default level)
+parc l backup.parc                   # list
+parc t backup.parc                   # verify CRCs
+parc x backup.parc -dpout            # extract keeping paths
+parc e backup.parc -dpout            # extract without paths
 ```
 
-En Windows, `parc.exe` se usa igual desde `cmd` o PowerShell.
+On Windows, `parc.exe` works the same from `cmd` or PowerShell.
 
-## Documentación
+## Documentation
 
-- [[Instalacion|Instalación]] — binarios y compilación.
-- [[Comandos]] — `l`, `lb`, `t`, `x`, `e`, `a`, `u`, `f`, `d`, `r`.
-- [[Opciones]] — referencia completa y códigos de salida.
-- [[Compresion|Compresión y niveles]] — métodos, `-m1`…`-mx`, bloques sólidos.
-- [[Recuperacion-y-volumenes|Recuperación y volúmenes]] — `-rr` y `-v`.
-- [[Cifrado]] — `-p`, `-hp` y algoritmos.
-- [[Formato]] — el contenedor `.parc`.
-- [[Benchmarks]] — comparación con FreeArc 0.67.1.
-- [[Compilar]] — `build.sh` y toolchains.
-- [[Pruebas]] — qué se prueba y cómo.
-- [[Limitaciones-y-FAQ|Limitaciones y FAQ]].
-- [[Version-0.0.1|Versión 0.0.1]].
+- [Installation](Installation) — binaries and building from source.
+- [Commands](Commands) — `l`, `lb`, `t`, `x`, `e`, `a`, `u`, `f`, `d`, `r`.
+- [Options](Options) — full reference and exit codes.
+- [Compression and levels](Compression) — methods, `-m1`…`-mx`, solid blocks.
+- [Recovery and volumes](Recovery-and-volumes) — `-rr` and `-v`.
+- [Encryption](Encryption) — `-p`, `-hp` and algorithms.
+- [Format](Format) — the `.parc` container.
+- [Benchmarks](Benchmarks) — comparison with FreeArc 0.67.1.
+- [Building](Building) — `build.sh` and toolchains.
+- [Testing](Testing) — what is tested and how.
+- [Limitations and FAQ](Limitations-and-FAQ).
+- [Version 0.0.1](Version-0.0.1).
 
-## Enlaces
+## Links
 
-- Código y *issues*: <https://github.com/YadeWira/PArc>
-- Manual completo: [docs/USO.md](https://github.com/YadeWira/PArc/blob/main/docs/USO.md)
-- Formato: [docs/formato/FORMATO-PARC.md](https://github.com/YadeWira/PArc/blob/main/docs/formato/FORMATO-PARC.md)
-- Estado del proyecto: [docs/ESTADO.md](https://github.com/YadeWira/PArc/blob/main/docs/ESTADO.md)
+- Source and issues: <https://github.com/YadeWira/PArc>
+- Full manual: [docs/USO.md](https://github.com/YadeWira/PArc/blob/main/docs/USO.md) (Spanish)
+- Format: [docs/formato/FORMATO-PARC.md](https://github.com/YadeWira/PArc/blob/main/docs/formato/FORMATO-PARC.md) (Spanish)
+- Project status: [docs/ESTADO.md](https://github.com/YadeWira/PArc/blob/main/docs/ESTADO.md) (Spanish)
