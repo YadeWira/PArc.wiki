@@ -36,6 +36,6 @@ On Windows, `parc.exe` works the same from `cmd` or PowerShell.
 ## Links
 
 - Source and issues: <https://github.com/YadeWira/PArc>
-- Full manual: [docs/USO.md](https://github.com/YadeWira/PArc/blob/main/docs/USO.md) (Spanish)
-- Format: [docs/formato/FORMATO-PARC.md](https://github.com/YadeWira/PArc/blob/main/docs/formato/FORMATO-PARC.md) (Spanish)
-- Project status: [docs/ESTADO.md](https://github.com/YadeWira/PArc/blob/main/docs/ESTADO.md) (Spanish)
+- Full manual: [docs/USO.md](https://github.com/YadeWira/PArc/blob/main/docs/USO.md)
+- Format: [docs/formato/FORMATO-PARC.md](https://github.com/YadeWira/PArc/blob/main/docs/formato/FORMATO-PARC.md)
+- Project status: [docs/ESTADO.md](https://github.com/YadeWira/PArc/blob/main/docs/ESTADO.md)

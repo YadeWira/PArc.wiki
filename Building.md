@@ -25,7 +25,7 @@
 
 ```
 src/                     Pascal sources
-docs/                    manual and format (Spanish)
+docs/                    manual and format
 tests/                   tests, oracles and fuzzers
 reference/freearc-0.67/  only Compression/: C reference sources
 build.sh                 build script
