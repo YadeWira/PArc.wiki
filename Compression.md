@@ -22,7 +22,7 @@ parc a x.parc data -m"exe+dispack070+lzma"
 
 GRZip adapts its LZP parameters per block: BWT blocks of 4 MB or more use `l64/h22`, while small blocks keep the fast defaults. This is stored in the block mode, so existing archives remain readable.
 
-Presets choose a method per file type (text, binary, already compressed, WAV/BMP, etc.) and group files into solid blocks. You can control blocking with `-s-` (non-solid), `-se` (by extension), `-s<N>f` (N files) or `-s<N>m` (minimum size). Independent data blocks are compressed in parallel (workers limited by `PARC_THREADS`). Extraction also decodes independent blocks in parallel before writing.
+Presets choose a method per file type (text, binary, already compressed, WAV/BMP, etc.) and group files into solid blocks. Without `-s`, PArc uses automatic 64 MB blocks for `-m1`…`-m3` and 32 MB for `-m4`…`-m9`/`-mx`; `-mxx` keeps one block for maximum CM ratio. You can control blocking with `-s-` (non-solid), `-se` (by extension), `-s<N>f` (N files) or `-s<N>m` (minimum size). Independent data blocks are compressed in parallel (workers limited by `PARC_THREADS`). Extraction also decodes independent blocks in parallel before writing.
 
 ## What to expect
 

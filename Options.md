@@ -9,7 +9,7 @@
 | `-si[name]` | `a`: add data from stdin under that name |
 | `-` | read/write the archive through stdin/stdout |
 | `-m<method>` | preset `-m0`…`-m9`, `-mx` (max, fast decode), `-mxx` (CM max, slow decode), or an explicit method (`-mlzma`, experimental `-mbcj2`) |
-| `-s...` | solid blocks: `-s-` non-solid, `-se` by extension, `-s<N>`, `-s<N>f`, `-s<N>m` |
+| `-s...` | solid blocks: default 64 MB (`-m1`…`-m3`) or 32 MB (`-m4`…`-m9`/`-mx`); `-s-` non-solid, `-se` by extension, `-s<N>`, `-s<N>f`, `-s<N>m` |
 | `-x<pattern>` | exclude files. **Attached**: `-x*.tmp` (quote it if the shell expands it) |
 | `-r` | patterns also match files in subdirectories |
 | `-rr...` | recovery record: `-rr`, `-rr5%`, `-rr10`, `-rr10m`, `-rr10;4096`, `-rr-` |
