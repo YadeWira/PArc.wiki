@@ -1,6 +1,6 @@
 # Benchmarks
 
-Comparison against **FreeArc 0.67.1** using its built-in presets (`arc.exe -cfg-`), via `tests/bench_vs_freearc.sh`. FreeArc is only a performance oracle; PArc does not read or write `.arc`.
+Comparison against **FreeArc 0.67.1** using its built-in presets (`arc.exe -cfg-`), via `tests/bench_vs_freearc.sh`. FreeArc is only a performance oracle; PArc does not read or write `.arc`. Both use **4 compression threads** (`PARC_THREADS=4`, `Arc.exe -mt4`); times are the best of two runs.
 
 Test corpora (5–44 MB): C headers from `/usr/include`, Python sources, HTML documentation, `.so` binaries, a mixed set, a heterogeneous corpus and 3,000 small files.
 
@@ -24,13 +24,13 @@ Wall-clock time on the 44 MB mixed corpus (FreeArc includes Wine startup):
 
 | level | PArc | FreeArc | | level | PArc | FreeArc |
 |---|---|---|---|---|---|---|
-| `-m1` | 1.10 s | 1.87 s | | `-m6` | 6.42 s | 10.96 s |
-| `-m2` | 1.59 s | 2.74 s | | `-m7` | 6.50 s | 10.80 s |
-| `-m3` | 2.68 s | 4.28 s | | `-m8` | 6.19 s | 10.73 s |
-| `-m4` | 4.18 s | 6.34 s | | `-m9` | 6.28 s | 10.82 s |
-| `-m5` | 4.32 s | 9.04 s | | `-mx` (CM) | 32.0 s | 10.5 s |
+| `-m1` | 1.10 s | 1.68 s | | `-m6` | 6.08 s | 10.28 s |
+| `-m2` | 1.67 s | 2.44 s | | `-m7` | 5.88 s | 10.32 s |
+| `-m3` | 2.81 s | 3.97 s | | `-m8` | 6.01 s | 10.29 s |
+| `-m4` | 4.21 s | 6.21 s | | `-m9` | 5.87 s | 10.60 s |
+| `-m5` | 4.24 s | 8.60 s | | `-mx` (CM) | 33.05 s | 10.48 s |
 
-Across all seven corpora PArc is also ahead or tied within noise at every level up to `-m9`. Independent blocks are compressed in parallel at every level; `t` verifies them in parallel too (mixed corpus: ~3.5 s -> ~2.5 s at `-m6`). `-mx` trades speed for ratio: on the 20 MB text corpus it takes ~15 s vs ~4.1 s for FreeArc `-mx`, but produces 1.81 MB vs 2.16 MB. Size margins at `-m5`/`-m6` on the heterogeneous corpus are small (0.04–0.14%).
+Across four corpora (text, binaries, mixed, many small files; 89 MB total) PArc is smaller in **40 of 40** level×corpus pairs and faster in **35 of 40**. The exceptions are `-mx` on all four corpora and `-m1` on binaries (0.91 s vs 0.59 s, still 10.2% smaller). In `-m1`…`-m9` the typical speed advantage is 1.4–2.2× with 0.2–12.9% smaller archives. `-mx` is 7.5–16.1% smaller than FreeArc but 1.2–4.2× slower; against PArc's own `-m9` it saves 7–15% at 3.5–5.6× the time. Independent blocks are compressed and verified in parallel.
 
 ## Reproduce
 
