@@ -25,9 +25,9 @@
 
 | file | SHA-256 |
 |---|---|
-| `parc-0.0.1-linux-x86_64` | `46ca103491e71e97520296b024ef0c8fba925cfe1f61ac133f34548aca97c0f7` |
-| `parc-0.0.1-win64.exe` | `69f7aff78b1ce75c0d351e69a36818eac01dc4b805c83ff5a96484adfd5e3e5b` |
-| `parc-0.0.1-win32.exe` | `d0d7691703069db97e90bc547037dee007687581320ed9ebca8f141f5614de5b` |
+| `parc-0.0.1-linux-x86_64` | `4e2c99b54132364913b493845feb97a67a84b8af1cd48676a2362f63c66f71ec` |
+| `parc-0.0.1-win64.exe` | `d0c39716cd4dfe07adb7bd2544c331ab963e2c215e807bfe7aa8c160cf993654` |
+| `parc-0.0.1-win32.exe` | `c53669339779593d0a882e90f9073c4a80dd1fa41a852552b0cff682f2ae708e` |
 
 They will be attached to the GitHub release once the launch is approved. They can also be built with:
 
