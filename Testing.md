@@ -19,5 +19,6 @@ python3 tests/fuzz.py build/linux64/parc 100 build/linux64/parc
 - Codec tests compare against FreeArc C decoders; LZMA tests also compare against liblzma.
 - Fuzzing: 100 corrupted variants must never crash or hang.
 - `t` verifies independent blocks in parallel (workers limited by `PARC_THREADS`); results and exit codes are the same as the serial path.
+- `x`/`e` decode independent blocks in parallel to temporary files and then write sequentially, preserving order, prompts, links and errors.
 
 Version 0.0.1 status and platform matrix: [Version 0.0.1](Version-0.0.1).

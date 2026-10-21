@@ -19,7 +19,7 @@ parc a x.parc data -m"exe+dispack070+lzma"
 - `-mx`: maximum compression; uses the context-mixing codec (`cm`) on text and binaries. Much slower than `-m9`, but 8–16% smaller on the test corpora.
 - Default: `-m4`.
 
-Presets choose a method per file type (text, binary, already compressed, WAV/BMP, etc.) and group files into solid blocks. You can control blocking with `-s-` (non-solid), `-se` (by extension), `-s<N>f` (N files) or `-s<N>m` (minimum size). Independent data blocks are compressed in parallel (workers limited by `PARC_THREADS`).
+Presets choose a method per file type (text, binary, already compressed, WAV/BMP, etc.) and group files into solid blocks. You can control blocking with `-s-` (non-solid), `-se` (by extension), `-s<N>f` (N files) or `-s<N>m` (minimum size). Independent data blocks are compressed in parallel (workers limited by `PARC_THREADS`). Extraction also decodes independent blocks in parallel before writing.
 
 ## What to expect
 
