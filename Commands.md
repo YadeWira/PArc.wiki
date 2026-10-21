@@ -4,7 +4,13 @@ General syntax:
 
 ```sh
 parc <command> <archive.parc> [files/patterns...] [options]
+parc help [command]
+parc --version
 ```
+
+`parc` without arguments shows a short help summary; `parc help` prints the full option
+reference and `parc help <command>` explains one command. `--version` (or `-V`) prints only the
+version.
 
 | command | action |
 |---|---|
