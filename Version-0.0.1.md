@@ -21,6 +21,7 @@
 - **SREP win32**: verified with the 32-bit binary and a cross-checked archive on Linux.
 - **Context mixing (`cm`)**: round-trip verified on Linux, Windows 10 x64 and Windows 7 SP1 x64 with both 32- and 64-bit binaries; cross-checked archives on Linux.
 - Linux ↔ Windows `.parc` round-trips compared byte by byte with `diff`.
+- Final preset rebuild: Windows x64/x86 binaries smoke-tested under Wine 10.0 (`-m2`, `-m3`, `-mx`, `-mxx`, create/test/extract).
 
 ## Prepared artifacts
 
