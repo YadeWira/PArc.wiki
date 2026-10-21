@@ -22,14 +22,15 @@
 - **Context mixing (`cm`)**: round-trip verified on Linux, Windows 10 x64 and Windows 7 SP1 x64 with both 32- and 64-bit binaries; cross-checked archives on Linux.
 - Linux ↔ Windows `.parc` round-trips compared byte by byte with `diff`.
 - Final preset rebuild: Windows x64/x86 binaries smoke-tested under Wine 10.0 (`-m2`, `-m3`, `-mx`, `-mxx`, create/test/extract).
+- `-mbcj2` (experimental BCJ2-style x86 filter) round-trip on synthetic markers, random data and Windows/Linux binaries.
 
 ## Prepared artifacts
 
 | file | SHA-256 |
 |---|---|
-| `parc-0.0.1-linux-x86_64` | `504c955cc35c4097f57f60cd86c12ecf4670874b0b11a079f663a49741dc47cf` |
-| `parc-0.0.1-win64.exe` | `1435f224705bb67fe97df9afceac0fc185e3960da33311e712e1266aee3f41d0` |
-| `parc-0.0.1-win32.exe` | `190ab35ce18da642349e5969b60afdc10ede130d10127d4525c66ee690fe43f0` |
+| `parc-0.0.1-linux-x86_64` | `f4b6748e07275488fe1feaa962892e1330370b6f1810bf1ef20a996750cb7ac7` |
+| `parc-0.0.1-win64.exe` | `1e45d59d9ca73362b36886d67978e6f882d36ff18df95428962ef75471b04ee9` |
+| `parc-0.0.1-win32.exe` | `444dccfe0d07216b68e337d820beb452d9be7803f225f83bdd84154d8400cf0e` |
 
 They will be attached to the GitHub release once the launch is approved. They can also be built with:
 
