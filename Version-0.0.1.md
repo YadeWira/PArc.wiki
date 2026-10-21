@@ -8,7 +8,7 @@
 - **Reed–Solomon** recovery (`parc-rs1`); the `.arc` XOR scheme was removed.
 - Volumes, authenticated encryption, stdin/stdout, symlinks and long paths.
 - Codecs in Pascal: LZMA, PPMd, GRZip, Dict, LZP, Tornado, REP, Delta, MM/TTA, BCJ, DisPack, SREP and LZ4.
-- `-m1`…`-m9` presets tuned to be **smaller and faster** than FreeArc 0.67.1; `-mx` uses a new context-mixing (`cm`) codec, 8–16% smaller on the test corpora at the cost of speed (see [Benchmarks](Benchmarks)).
+- `-m1`…`-m9` presets tuned to be **smaller and faster** than FreeArc 0.67.1. `-mx` is the maximum with fast decompression (PPMd/LZMA); `-mxx` is the context-mixing (`cm`) maximum, 8–16% smaller but 5–40× slower to decode (see [Benchmarks](Benchmarks)).
 - Independent blocks are compressed, verified and extracted in parallel; archive sizes and output bytes are unchanged.
 - **SFX creation removed** (`-sfx`, `parcsfx`). Existing SFX archives are still read and updated while preserving their stub.
 - `-fmt` no longer exists; PArc only writes `.parc`.
@@ -26,9 +26,9 @@
 
 | file | SHA-256 |
 |---|---|
-| `parc-0.0.1-linux-x86_64` | `9d56207d2a5c0617e7397da44bedc49423d5a45a7a254ae6b6e01b0ad9da1c86` |
-| `parc-0.0.1-win64.exe` | `e0d84cb7eac90ebea3dac83e04efb6e8c9304d9c41e5ba6a208adc446f3c69ae` |
-| `parc-0.0.1-win32.exe` | `0432bfd64e3e1b12d7232d9418760c5f334ec9df5c62b09a6e9230bc47bf6dc8` |
+| `parc-0.0.1-linux-x86_64` | `def2def8c1f942e3c425abfc04f04ffc585a2bb4e684b6ddb753e12e78129e61` |
+| `parc-0.0.1-win64.exe` | `8f7a8eabe19da709025d0ecef85a07a7a8523efa992236bd33e6c271f7eec8ab` |
+| `parc-0.0.1-win32.exe` | `233e0dbbfa8eaa940ac53efc50208babcc406cd0f43a18fee5f218d7b8703806` |
 
 They will be attached to the GitHub release once the launch is approved. They can also be built with:
 

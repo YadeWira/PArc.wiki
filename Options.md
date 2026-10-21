@@ -8,7 +8,7 @@
 | `-so` | `x`/`e`: write extracted contents to stdout |
 | `-si[name]` | `a`: add data from stdin under that name |
 | `-` | read/write the archive through stdin/stdout |
-| `-m<method>` | preset `-m0`…`-m9`, `-mx`, or an explicit method (`-mlzma`) |
+| `-m<method>` | preset `-m0`…`-m9`, `-mx` (max, fast decode), `-mxx` (CM max, slow decode), or an explicit method (`-mlzma`) |
 | `-s...` | solid blocks: `-s-` non-solid, `-se` by extension, `-s<N>`, `-s<N>f`, `-s<N>m` |
 | `-x<pattern>` | exclude files. **Attached**: `-x*.tmp` (quote it if the shell expands it) |
 | `-r` | patterns also match files in subdirectories |

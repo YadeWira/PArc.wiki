@@ -16,7 +16,8 @@ parc a x.parc data -m"exe+dispack070+lzma"
 
 - `-m0`: store.
 - `-m1`…`-m9`: FreeArc-style presets, tuned in PArc for better ratio and speed than FreeArc 0.67.1 (see [Benchmarks](Benchmarks)).
-- `-mx`: maximum compression; uses the context-mixing codec (`cm`) on text and binaries. Much slower than `-m9`, but 8–16% smaller on the test corpora.
+- `-mx`: maximum ratio with fast decompression; uses PPMd for text and LZMA for binaries. Slightly smaller than `-m9` and fast to extract.
+- `-mxx`: absolute maximum ratio; uses the context-mixing codec (`cm`) on text and binaries. 8–16% smaller than `-mx`, but decompression is 5–40× slower.
 - Default: `-m4`.
 
 Presets choose a method per file type (text, binary, already compressed, WAV/BMP, etc.) and group files into solid blocks. You can control blocking with `-s-` (non-solid), `-se` (by extension), `-s<N>f` (N files) or `-s<N>m` (minimum size). Independent data blocks are compressed in parallel (workers limited by `PARC_THREADS`). Extraction also decodes independent blocks in parallel before writing.
@@ -25,6 +26,6 @@ Presets choose a method per file type (text, binary, already compressed, WAV/BMP
 
 - `-m1`…`-m3`: fast, good for interactive use.
 - `-m4`/`-m5`: balance.
-- `-m6`…`-mx`: large text/binary sets; more memory and time.
+- `-m6`…`-mx`: large text/binary sets; more memory and time. `-mxx` only when decompression time does not matter.
 
 Local results and methodology are in [Benchmarks](Benchmarks). FreeArc external compressors (precomp, ECM, JPG, PPMonstr, Durilca, CCM, etc.) are out of scope.
