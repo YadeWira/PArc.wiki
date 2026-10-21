@@ -1,6 +1,6 @@
 # Version 0.0.1
 
-**Status:** release candidate. Testing is complete; the tag and release await approval.
+**Status:** released on 2026-10-21 — [GitHub release](https://github.com/YadeWira/PArc/releases/tag/v0.0.1).
 
 ## Highlights
 
@@ -24,7 +24,7 @@
 - Final preset rebuild: Windows x64/x86 binaries smoke-tested under Wine 10.0 (`-m2`, `-m3`, `-mx`, `-mxx`, create/test/extract).
 - `-mbcj2` (experimental BCJ2-style x86 filter) round-trip on synthetic markers, random data and Windows/Linux binaries.
 
-## Prepared artifacts
+## Artifacts
 
 | file | SHA-256 |
 |---|---|
@@ -32,7 +32,7 @@
 | `parc-0.0.1-win64.exe` | `c20e7c4140a1706dd21ce2a7460dc3fc9e5eb6324f2c66183c243ffd3ab9642d` |
 | `parc-0.0.1-win32.exe` | `3e10e57c115a85d9f16d69d6b74bb5c031ea8d369dcba1dc69949970ae6aa761` |
 
-They will be attached to the GitHub release once the launch is approved. They can also be built with:
+They are attached to the GitHub release. They can also be built with:
 
 ```sh
 ./build.sh linux64
