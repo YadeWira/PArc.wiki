@@ -24,11 +24,11 @@ Wall-clock time on the 44 MB mixed corpus (FreeArc includes Wine startup):
 
 | level | PArc | FreeArc | | level | PArc | FreeArc |
 |---|---|---|---|---|---|---|
-| `-m1` | 1.17 s | 2.03 s | | `-m6` | 9.05 s | 10.81 s |
-| `-m2` | 1.96 s | 2.81 s | | `-m7` | 9.22 s | 10.72 s |
-| `-m3` | 3.42 s | 4.16 s | | `-m8` | 8.95 s | 10.75 s |
-| `-m4` | 4.93 s | 6.41 s | | `-m9` | 8.76 s | 10.62 s |
-| `-m5` | 7.07 s | 8.74 s | | `-mx` (CM) | 32.1 s | 10.8 s |
+| `-m1` | 1.10 s | 1.87 s | | `-m6` | 6.42 s | 10.96 s |
+| `-m2` | 1.59 s | 2.74 s | | `-m7` | 6.50 s | 10.80 s |
+| `-m3` | 2.68 s | 4.28 s | | `-m8` | 6.19 s | 10.73 s |
+| `-m4` | 4.18 s | 6.34 s | | `-m9` | 6.28 s | 10.82 s |
+| `-m5` | 4.32 s | 9.04 s | | `-mx` (CM) | 32.0 s | 10.5 s |
 
 Across all seven corpora PArc is also ahead or tied within noise at every level up to `-m9`. `-mx` trades speed for ratio: on the 20 MB text corpus it takes ~15 s vs ~4.1 s for FreeArc `-mx`, but produces 1.81 MB vs 2.16 MB. Size margins at `-m5`/`-m6` on the heterogeneous corpus are small (0.04–0.14%).
 
