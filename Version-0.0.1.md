@@ -18,15 +18,16 @@
 - **Windows 10 x64**: 64-bit and 32-bit binaries under WOW64; create/list/test/extract, `u`/`f`/`d`, encryption, `-rr`, volumes and UTF-8 names.
 - **Windows 7 SP1 x64**: 32-bit and 64-bit binaries, including archives created on Linux and vice versa.
 - **SREP win32**: verified with the 32-bit binary and a cross-checked archive on Linux.
+- **Context mixing (`cm`)**: round-trip verified on Linux, Windows 10 x64 and Windows 7 SP1 x64 with both 32- and 64-bit binaries; cross-checked archives on Linux.
 - Linux ↔ Windows `.parc` round-trips compared byte by byte with `diff`.
 
 ## Prepared artifacts
 
 | file | SHA-256 |
 |---|---|
-| `parc-0.0.1-linux-x86_64` | `deab1bee1b0d65c6895a511928f5eba126ec185f5fcae1cd04389a93cd1ab4ce` |
-| `parc-0.0.1-win64.exe` | `5b4d01ab51d51557ed22d505fe705acd52ce6ea8bd208fbc19faa964beb67eb4` |
-| `parc-0.0.1-win32.exe` | `f255ecf4aa10cf57343ae1713d8519ae40562d05362c8173e7d56346aca8f678` |
+| `parc-0.0.1-linux-x86_64` | `46ca103491e71e97520296b024ef0c8fba925cfe1f61ac133f34548aca97c0f7` |
+| `parc-0.0.1-win64.exe` | `69f7aff78b1ce75c0d351e69a36818eac01dc4b805c83ff5a96484adfd5e3e5b` |
+| `parc-0.0.1-win32.exe` | `d0d7691703069db97e90bc547037dee007687581320ed9ebca8f141f5614de5b` |
 
 They will be attached to the GitHub release once the launch is approved. They can also be built with:
 
