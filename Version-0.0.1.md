@@ -9,6 +9,7 @@
 - Volumes, authenticated encryption, stdin/stdout, symlinks and long paths.
 - Codecs in Pascal: LZMA, PPMd, GRZip, Dict, LZP, Tornado, REP, Delta, MM/TTA, BCJ, DisPack, SREP and LZ4.
 - `-m1`…`-m9` presets tuned to be **smaller and faster** than FreeArc 0.67.1; `-mx` uses a new context-mixing (`cm`) codec, 8–16% smaller on the test corpora at the cost of speed (see [Benchmarks](Benchmarks)).
+- Independent blocks are compressed, verified and extracted in parallel; archive sizes and output bytes are unchanged.
 - **SFX creation removed** (`-sfx`, `parcsfx`). Existing SFX archives are still read and updated while preserving their stub.
 - `-fmt` no longer exists; PArc only writes `.parc`.
 
@@ -25,9 +26,9 @@
 
 | file | SHA-256 |
 |---|---|
-| `parc-0.0.1-linux-x86_64` | `9bb9afc1789b353c09edb34d7420be8c586bd61e93cad57afcee25fbca5477c9` |
-| `parc-0.0.1-win64.exe` | `1ed0a581379d7c898b80fe1df9f7c59c170c37f022dec85c1a770fad50aefe3c` |
-| `parc-0.0.1-win32.exe` | `467b7315bbdd5686fb99859ba0325f1d5d0fc12ebe1f652ec529a61421ce24f0` |
+| `parc-0.0.1-linux-x86_64` | `9d56207d2a5c0617e7397da44bedc49423d5a45a7a254ae6b6e01b0ad9da1c86` |
+| `parc-0.0.1-win64.exe` | `e0d84cb7eac90ebea3dac83e04efb6e8c9304d9c41e5ba6a208adc446f3c69ae` |
+| `parc-0.0.1-win32.exe` | `0432bfd64e3e1b12d7232d9418760c5f334ec9df5c62b09a6e9230bc47bf6dc8` |
 
 They will be attached to the GitHub release once the launch is approved. They can also be built with:
 

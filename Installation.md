@@ -13,7 +13,7 @@ parc                                     # prints version and help
 Check:
 
 ```sh
-parc 2>&1 | head -1     # PArc 0.0.1 — archivador .parc
+parc 2>&1 | head -1     # PArc 0.0.1 — .parc archiver
 ```
 
 ## Windows 7+ (x86/x64)
