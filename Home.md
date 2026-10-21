@@ -1,6 +1,6 @@
 # PArc
 
-**PArc 0.0.1** is a command-line archiver written in Free Pascal for **Windows 7+ (x86/x64)** and **Linux x64**. It uses its own archive format, **`.parc`**, a modernized descendant of the FreeArc container: nanosecond timestamps, Windows attributes, Unix permissions and symlinks, solid blocks, Reed–Solomon recovery, volumes and authenticated encryption.
+**PArc 0.0.2** is a command-line archiver written in Free Pascal for **Windows 7+ (x86/x64)** and **Linux x64**. It uses its own archive format, **`.parc`**, a modernized descendant of the FreeArc container: nanosecond timestamps, Windows attributes, Unix permissions and symlinks, solid blocks, Reed–Solomon recovery, volumes and authenticated encryption.
 
 > **Scope:** PArc reads and writes **only `.parc`**. It does not read or write `.arc`; that format and the other containers (`.zip`, `.7z`, `.rar`) live in [FreeArc-ex](https://github.com/YadeWira/FreeArc-ex).
 >
@@ -31,7 +31,7 @@ On Windows, `parc.exe` works the same from `cmd` or PowerShell.
 - [Building](Building) — `build.sh` and toolchains.
 - [Testing](Testing) — what is tested and how.
 - [Limitations and FAQ](Limitations-and-FAQ).
-- [Version 0.0.1](Version-0.0.1).
+- [Version 0.0.2](Version-0.0.2).
 
 ## Links
 

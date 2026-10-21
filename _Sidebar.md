@@ -1,4 +1,4 @@
-## PArc 0.0.1
+## PArc 0.0.2
 
 - [Home](Home)
 - [Installation](Installation)
@@ -12,4 +12,5 @@
 - [Building](Building)
 - [Testing](Testing)
 - [Limitations and FAQ](Limitations-and-FAQ)
+- [Version 0.0.2](Version-0.0.2)
 - [Version 0.0.1](Version-0.0.1)
